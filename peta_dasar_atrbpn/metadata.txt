@@ -1,0 +1,18 @@
+[general]
+name=Peta Dasar ATRBPN
+qgisMinimumVersion=3.36
+qgisMaximumVersion=4.99
+description=Show aerial photos and the Tile Map Index (TMI) from Indonesia's petadasar.atrbpn.go.id portal in QGIS, with a tile cache and GeoTIFF, MBTiles, and GeoPackage export
+about=Displays aerial photos and the Tile Map Index (TMI) from the Peta Dasar portal of the Indonesian Ministry of Agrarian Affairs and Spatial Planning / National Land Agency (ATR/BPN) directly in QGIS. The portal's CAPTCHA is shown in the plugin panel and must be typed in by the user. Session cookies are kept in memory only. Tiles can be saved to a cache folder for offline use, and aerial photos can be exported to GeoTIFF, MBTiles, or GeoPackage. Other tools: place search (OpenStreetMap Nominatim), transparency, swipe, and split view.
+    Requirements and restrictions: the data covers Indonesia only, and an internet connection to petadasar.atrbpn.go.id is needed to load new tiles. No additional Python packages are required. The interface is available in Indonesian (default) and English. This is not an official ATR/BPN product; make sure you have permission before downloading or sharing the data.
+version=1.0.0
+changelog=1.0.0 First release: aerial photos and TMI in QGIS, tile cache, GeoTIFF, MBTiles, and GeoPackage export, and an Indonesian or English interface.
+tags=indonesia,atr/bpn,aerial photo,basemap,tiles,cache,geotiff,mbtiles
+category=Web
+icon=icon.png
+author=krszxcksky
+email=krszxcksky@gmail.com
+homepage=https://github.com/krszxcksky/Peta-Dasar-ATRBPN
+repository=https://github.com/krszxcksky/Peta-Dasar-ATRBPN
+tracker=https://github.com/krszxcksky/Peta-Dasar-ATRBPN/issues
+experimental=True
